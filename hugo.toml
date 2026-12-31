@@ -5,10 +5,14 @@ enableRobotsTXT = true
 disableKinds = ['taxonomy', 'term']
 
 [params]
-  subtitle = 'Notes on software and the things I build.'
+  subtitle = 'I build things and sometimes write about them.'
   description = 'Hamza’s personal blog about software and the things he builds.'
   mainSections = ['posts']
   disableThemeSwitcher = true
+  github = 'https://github.com/3ux1n3'
+  instagram = 'https://www.instagram.com/3ux1n3/'
+  x = 'https://x.com/3ux1n3'
+  email = 'hamza@partnerswire.com'
 
 [markup.highlight]
   style = 'github-dark'

@@ -19,8 +19,19 @@ h1, h2, h3, h4, h5, h6, code, pre, blockquote, .footer {
 }
 h1, h2, h3, h4, h5, h6 { font-weight: 700; }
 .wrapper { width: calc(100% - 2.5rem); }
-.header .site-description { gap: 1rem; }
-.site-description a { min-width: 2rem; text-align: center; }
+.footer { font-size: .875rem; }
+.header { border-bottom: 1px solid #f4f4f4; }
+.header .site-description { flex-wrap: wrap; align-items: center; gap: .5rem 1rem; }
+.contact-links { display: flex; }
+.site-description .contact-links a {
+  display: grid;
+  place-items: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  font-size: 1.125rem;
+  text-decoration: none;
+}
+.contact-links a:hover { opacity: .7; }
 .post-header .title { font-size: clamp(1.5rem, 5vw, 2.25rem); }
 .recent-posts .posts .post .meta, .post .post-header .meta,
 .list .posts .post .meta, .section .section-header {
@@ -30,6 +41,7 @@ h1, h2, h3, h4, h5, h6 { font-weight: 700; }
 .markdown p { margin-bottom: 1.5em; }
 .markdown table { display: block; overflow-x: auto; }
 @media (prefers-color-scheme: dark) {
+  .header { border-bottom-color: #333; }
   .recent-posts .posts .post .meta, .post .post-header .meta,
   .list .posts .post .meta, .section .section-header { color: #bbb; }
 }

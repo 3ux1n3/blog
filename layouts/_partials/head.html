@@ -2,12 +2,12 @@
   <h1 class="site-title"><a href="/">{{ site.Title }}</a></h1>
   <div class="site-description">
     <span>{{ site.Params.subtitle }}</span>
-    <a href="/index.xml" aria-label="RSS feed" title="RSS feed">&#xf09e;</a>
+    <div class="contact-links" role="group" aria-label="Contact and feeds">
+      {{ with site.Params.email }}<a href="mailto:{{ . }}" aria-label="Email Hamza" title="Email">&#xf0e0;</a>{{ end }}
+      <a href="{{ site.Params.github }}" rel="me" aria-label="GitHub" title="GitHub">&#xf09b;</a>
+      <a href="{{ site.Params.instagram }}" rel="me" aria-label="Instagram" title="Instagram">&#xf16d;</a>
+      <a href="{{ site.Params.x }}" rel="me" aria-label="X" title="X">&#xe8c9;</a>
+      <a href="/index.xml" aria-label="RSS feed" title="RSS feed">&#xf09e;</a>
+    </div>
   </div>
-  <nav aria-label="Blog">
-    <ul class="flat">
-      <li><a href="/">Home</a></li>
-      <li><a href="/posts/">Archive</a></li>
-    </ul>
-  </nav>
 </header>

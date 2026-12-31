@@ -2,8 +2,10 @@
 
 {{ site.Params.subtitle }}
 
+## Articles
+
 {{ range (where site.RegularPages "Section" "posts").GroupByDate "2006" -}}
-## {{ .Key }}
+### {{ .Key }}
 {{ range .Pages }}
 - `{{ .Date.Format "Jan 02" }}` [{{ .Title }}](content/{{ .File.Path }}){{ with .Description }} — {{ . }}{{ end }}
 {{ end }}

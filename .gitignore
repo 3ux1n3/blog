@@ -3,4 +3,3 @@
 .hugo_build.lock
 .DS_Store
 *.ttf
-/content/posts/local-preview.md
