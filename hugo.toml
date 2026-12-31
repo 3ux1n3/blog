@@ -1,0 +1,23 @@
+baseURL = 'https://3ux1n3.dev/'
+title = 'Hamza'
+theme = 'ezhil'
+enableRobotsTXT = true
+disableKinds = ['taxonomy', 'term']
+
+[params]
+  subtitle = 'Notes on software and the things I build.'
+  description = 'Hamza’s personal blog about software and the things he builds.'
+  mainSections = ['posts']
+  disableThemeSwitcher = true
+
+[markup.highlight]
+  style = 'github-dark'
+
+[outputs]
+  home = ['HTML', 'RSS', 'Readme']
+
+[outputFormats.Readme]
+  mediaType = 'text/markdown'
+  baseName = 'README'
+  isPlainText = true
+  notAlternative = true

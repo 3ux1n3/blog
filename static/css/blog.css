@@ -1,0 +1,35 @@
+@font-face {
+  font-family: "JetBrainsMono Nerd Font";
+  src: url("../fonts/JetBrainsMonoNerdFont-Regular.woff2") format("woff2");
+  font-display: swap;
+}
+@font-face {
+  font-family: "JetBrainsMono Nerd Font";
+  src: url("../fonts/JetBrainsMonoNerdFont-Bold.woff2") format("woff2");
+  font-weight: 700;
+  font-display: swap;
+}
+body {
+  font-family: "JetBrainsMono Nerd Font", monospace;
+  line-height: 1.75;
+  overflow-wrap: anywhere;
+}
+h1, h2, h3, h4, h5, h6, code, pre, blockquote, .footer {
+  font-family: inherit;
+}
+h1, h2, h3, h4, h5, h6 { font-weight: 700; }
+.wrapper { width: calc(100% - 2.5rem); }
+.header .site-description { gap: 1rem; }
+.site-description a { min-width: 2rem; text-align: center; }
+.post-header .title { font-size: clamp(1.5rem, 5vw, 2.25rem); }
+.recent-posts .posts .post .meta, .post .post-header .meta,
+.list .posts .post .meta, .section .section-header {
+  font-size: .875rem;
+  color: #666;
+}
+.markdown p { margin-bottom: 1.5em; }
+.markdown table { display: block; overflow-x: auto; }
+@media (prefers-color-scheme: dark) {
+  .recent-posts .posts .post .meta, .post .post-header .meta,
+  .list .posts .post .meta, .section .section-header { color: #bbb; }
+}
